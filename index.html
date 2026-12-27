@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rabin Aryal | Research and data analysis</title>
+<meta name="description" content="Research and R data analysis reports by Rabin Aryal, Master of Forests student at the Australian National University.">
+<style>
+  :root { --bg:#ffffff; --text:#1d2421; --soft:#56615c; --line:#d9dfdc; --link:#17594a; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#151917; --text:#e8ecea; --soft:#a5b0ab; --line:#343c38; --link:#8fd0bd; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:680px; margin:0 auto; padding:72px 24px 96px; }
+  h1 { font:600 40px/1.15 Georgia, "Times New Roman", serif; margin:0 0 8px; }
+  .role { color:var(--soft); margin:0 0 20px; }
+  h2 { font:600 24px/1.3 Georgia, "Times New Roman", serif; margin:56px 0 8px; }
+  article { border-top:1px solid var(--line); padding:20px 0; }
+  h3 { font-size:18px; line-height:1.4; margin:0 0 6px; }
+  p { margin:0 0 8px; }
+  .meta { color:var(--soft); font-size:15px; margin:0; }
+  a { color:var(--link); text-underline-offset:3px; }
+  a:hover { text-decoration-thickness:2px; }
+  a:focus-visible { outline:2px solid var(--link); outline-offset:3px; }
+  @media (max-width:480px) { main { padding-top:44px; } h1 { font-size:34px; } }
+</style>
+</head>
+<body>
+<main>
+
+  <h1>Rabin Aryal</h1>
+  <p class="role">Master of Forests student, Australian National University</p>
+  <p>Forester by training, bird person by choice. I've led weekly birdwatching walks, run a vulture census and helped count winter birds in Nepal. Before ANU, I spent more than two years as a forestry technician, mapping forests and talking with the communities who use them.</p>
+  <p>Now I'm learning to make better sense of field data in R. Next stop, hopefully: a PhD on birds.</p>
+
+  <h2>Research</h2>
+  <article>
+    <h3>Socio-cultural impacts of tourism in Lumbini, a World Heritage Site</h3>
+    <p>Undergraduate thesis at Agriculture and Forestry University, Nepal, using the Delphi technique and questionnaires. Presented as a poster at the university's First Graduate Conference in 2023.</p>
+  </article>
+
+  <h2>Field experience</h2>
+  <article>
+    <h3>Bird Conservation Nepal, Hetauda</h3>
+    <p>Led weekly birding programs and a vulture census in Makwanpur, helped run the 2020 Winter Bird Census, and led seven conservation events that reached more than 300 people.</p>
+    <p class="meta">Volunteer, 2018 to 2023</p>
+  </article>
+  <article>
+    <h3>Green Pathway Services, Nepal</h3>
+    <p>Forest inventory, boundary mapping, geospatial analysis, household surveys and management plans for community forests.</p>
+    <p class="meta">Forestry technician, 2024 to 2026</p>
+  </article>
+
+  <h2>Data analysis reports</h2>
+
+  <!-- To add a report: copy from <article> to </article>, paste it below, then change the file name and text. -->
+  <article>
+    <h3><a href="spiders-fate.html">Does eating the first mate affect remating in redback spiders?</a></h3>
+    <p>Females that ate their first mate were less likely to accept a second one (32 females, Fisher's exact test, p = 0.0006).</p>
+    <p class="meta">Contingency tables, Fisher's exact test, odds ratios, mosaic plot, R Markdown. Based on a practice problem from BIOL6202, Australian National University.</p>
+  </article>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:aryalrabink@gmail.com">aryalrabink@gmail.com</a></p>
+
+</main>
+</body>
+</html>
